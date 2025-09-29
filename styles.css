@@ -1,0 +1,722 @@
+/* Base Reset and Typography */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Courier New", monospace;
+  background: #f5f5f5;
+  color: #333;
+  line-height: 1.4;
+  font-size: 14px;
+}
+
+/* =============================================================================
+   LAYOUT CONTAINERS
+   ============================================================================= */
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.wireframe-section {
+  background: white;
+  border: 3px solid #333;
+  margin-bottom: 40px;
+}
+
+.wireframe-header {
+  background: #333;
+  color: white;
+  padding: 15px 20px;
+  font-size: 1.2em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.wireframe-content {
+  padding: 20px;
+}
+
+.mockup {
+  border: 2px solid #666;
+  background: #fafafa;
+  margin-bottom: 20px;
+  min-height: 600px;
+  position: relative;
+  display: flex;
+}
+
+/* =============================================================================
+   NAVIGATION STYLES
+   ============================================================================= */
+
+/* Sidebar Navigation */
+.sidebar-nav {
+  width: 280px;
+  background: #e0e0e0;
+  border-right: 2px solid #666;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 20px;
+}
+
+.nav-logo {
+  font-weight: bold;
+  font-size: 1.1em;
+  border: 1px solid #333;
+  padding: 8px 15px;
+  margin-bottom: 20px;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-tab {
+  padding: 10px 20px;
+  border: 2px solid #333;
+  background: white;
+  cursor: pointer;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  font-family: "Courier New", monospace;
+  transition: background-color 0.2s;
+}
+
+.nav-tab:hover {
+  background: #f0f0f0;
+}
+
+.nav-tab.active {
+  background: #333;
+  color: white;
+}
+
+.sub-menu {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.sub-tab {
+  padding: 8px 15px;
+  border: 1px solid #333;
+  background: #f0f0f0;
+  font-size: 0.8em;
+  text-transform: uppercase;
+  font-family: "Courier New", monospace;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.sub-tab:hover {
+  background: #ddd;
+}
+
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.user-profile-box {
+  border: 1px solid #333;
+  padding: 8px 12px;
+  text-align: center;
+  font-size: 0.8em;
+}
+
+/* =============================================================================
+   MAIN CONTENT AREAS
+   ============================================================================= */
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  min-height: 500px;
+}
+
+.page-header {
+  border-bottom: 2px solid #666;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.page-title {
+  font-size: 1.4em;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.page-subtitle {
+  color: #666;
+  font-size: 0.9em;
+}
+
+/* =============================================================================
+   FORM ELEMENTS & BUTTONS
+   ============================================================================= */
+
+.btn {
+  padding: 6px 12px;
+  border: 2px solid #333;
+  background: white;
+  cursor: pointer;
+  font-size: 0.8em;
+  font-family: "Courier New", monospace;
+  text-transform: uppercase;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background: #f0f0f0;
+}
+
+.btn-primary {
+  background: #333;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #555;
+}
+
+.form-section {
+  border: 1px solid #666;
+  padding: 15px;
+  margin-top: 15px;
+  background: #f9f9f9;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 3px;
+  font-size: 0.8em;
+  text-transform: uppercase;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 5px;
+  border: 2px solid #333;
+  font-family: "Courier New", monospace;
+  font-size: 0.8em;
+  background: white;
+}
+
+.form-textarea {
+  height: 60px;
+  resize: vertical;
+}
+
+/* =============================================================================
+   DASHBOARD & METRICS
+   ============================================================================= */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.metric-card {
+  border: 2px solid #333;
+  padding: 12px;
+  text-align: center;
+  background: white;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.metric-placeholder {
+  border: 1px solid #666;
+  height: 25px;
+  margin: 4px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65em;
+  background: #f9f9f9;
+}
+
+.metric-value {
+  font-size: 1.4em;
+  font-weight: bold;
+  margin: 6px 0 3px 0;
+}
+
+.metric-label {
+  font-size: 0.65em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+/* =============================================================================
+   CHARTS & VISUALIZATIONS
+   ============================================================================= */
+
+.chart-placeholder {
+  border: 2px solid #666;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  background: white;
+  position: relative;
+  padding: 20px;
+}
+
+.chart-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  font-size: 0.9em;
+}
+
+.chart-description {
+  font-size: 0.8em;
+  color: #666;
+  text-align: center;
+  max-width: 80%;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+/* =============================================================================
+   FILTERS & CONTROLS
+   ============================================================================= */
+
+.filter-bar {
+  border: 2px solid #666;
+  padding: 15px;
+  margin-bottom: 20px;
+  background: #f9f9f9;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filter-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-label {
+  font-size: 0.8em;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.filter-select {
+  padding: 5px;
+  border: 2px solid #333;
+  font-family: "Courier New", monospace;
+  font-size: 0.8em;
+  width: 120px;
+  background: white;
+}
+
+.quick-filters {
+  display: flex;
+  gap: 5px;
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+
+.quick-filter {
+  padding: 4px 8px;
+  border: 1px solid #333;
+  background: white;
+  cursor: pointer;
+  font-size: 0.7em;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+
+.quick-filter:hover,
+.quick-filter.active {
+  background: #333;
+  color: white;
+}
+
+/* =============================================================================
+   FEEDBACK LIST & ITEMS
+   ============================================================================= */
+
+.feedback-list {
+  border: 2px solid #333;
+  background: white;
+}
+
+.feedback-item {
+  padding: 15px;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  gap: 15px;
+}
+
+.feedback-item:last-child {
+  border-bottom: none;
+}
+
+.sentiment-box {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #333;
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.sentiment-box.positive {
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 2px,
+    #333 2px,
+    #333 4px
+  );
+}
+
+.sentiment-box.negative {
+  background: #333;
+}
+
+.sentiment-box.neutral {
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 3px,
+    #333 3px,
+    #333 4px
+  );
+}
+
+.feedback-content {
+  flex: 1;
+}
+
+.feedback-meta {
+  display: flex;
+  gap: 15px;
+  font-size: 0.75em;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  flex-wrap: wrap;
+}
+
+.priority-box {
+  border: 1px solid #333;
+  padding: 1px 4px;
+  font-weight: bold;
+}
+
+.feedback-text {
+  border: 1px solid #999;
+  padding: 8px;
+  margin-bottom: 10px;
+  background: #fafafa;
+  font-size: 0.85em;
+  line-height: 1.3;
+}
+
+.feedback-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* =============================================================================
+   ISSUE MANAGEMENT
+   ============================================================================= */
+
+.issue-detail-box {
+  border: 2px solid #333;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: white;
+}
+
+.issue-header {
+  border-bottom: 1px solid #666;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.issue-title {
+  font-size: 1.1em;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.issue-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 0.8em;
+  color: #666;
+  flex-wrap: wrap;
+}
+
+.status-box {
+  border: 2px solid #333;
+  padding: 5px 10px;
+  font-size: 0.75em;
+  text-transform: uppercase;
+  font-weight: bold;
+  background: white;
+}
+
+.annotation {
+  position: relative;
+  border: 1px solid #999;
+  margin: 10px 0;
+  padding: 15px;
+  background: #fffacd;
+}
+
+.annotation-title {
+  font-weight: bold;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+  color: #8b4513;
+}
+
+.annotation-text {
+  font-size: 0.8em;
+  line-height: 1.3;
+  color: #654321;
+}
+
+/* =============================================================================
+   UTILITY CLASSES
+   ============================================================================= */
+
+.text-center {
+  text-align: center;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+
+.mb-15 {
+  margin-bottom: 15px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.p-10 {
+  padding: 10px;
+}
+
+.p-15 {
+  padding: 15px;
+}
+
+.p-20 {
+  padding: 20px;
+}
+
+.border-bottom {
+  border-bottom: 1px solid #aaa;
+}
+
+.border-solid {
+  border: 1px solid #333;
+}
+
+.bg-light {
+  background: #f9f9f9;
+}
+
+/* =============================================================================
+   RESPONSIVE DESIGN
+   ============================================================================= */
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar-nav {
+    width: 240px;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  .mockup {
+    flex-direction: column;
+  }
+
+  .sidebar-nav {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 2px solid #666;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .quick-filters {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .issue-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .chart-placeholder {
+    height: 220px;
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+  .nav-menu {
+    gap: 0;
+  }
+
+  .nav-tab {
+    border-bottom: none;
+  }
+
+  .nav-tab:last-child {
+    border-bottom: 2px solid #333;
+  }
+
+  .feedback-meta {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .feedback-actions {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* =============================================================================
+   PRINT STYLES
+   ============================================================================= */
+
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  .wireframe-section,
+  .mockup {
+    border-color: black;
+    background: white;
+  }
+
+  .annotation {
+    background: #f0f0f0;
+  }
+
+  .btn {
+    border-color: black;
+    background: white;
+    color: black;
+  }
+
+  .nav-tab.active {
+    background: black;
+    color: white;
+  }
+}
+
+/* Focus styles for keyboard navigation */
+.nav-tab:focus,
+.btn:focus,
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: 2px solid #333;
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .btn {
+    border-width: 3px;
+  }
+
+  .nav-tab {
+    border-width: 3px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

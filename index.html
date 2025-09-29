@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>United Airlines Feedback Platform</title>
+    <meta name="author" content="Customer Experience Team" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Executive Dashboard - Side Navigation -->
+      <section class="wireframe-section">
+        <header class="wireframe-header">
+          Executive Dashboard - Side Navigation Layout (Role: Executive)
+        </header>
+        <div class="wireframe-content">
+          <div class="annotation">
+            <div class="annotation-title">
+              User Story & Business Requirements
+            </div>
+            <div class="annotation-text">
+              As a <strong>VP of Customer Experience</strong>, I need an
+              executive dashboard that provides real-time feedback metrics,
+              sentiment trends, issue tracking, and resolution performance so I
+              can monitor overall customer experience health, identify critical
+              problems quickly, and make informed strategic decisions. The
+              dashboard should support drill-down views, trend visualizations,
+              and alert notifications to enable both high-level monitoring and
+              detailed analysis. <br /><br />
+              <strong>Key Features:</strong> Real-time metrics, trend analysis,
+              executive KPIs, alert notifications
+            </div>
+          </div>
+
+          <div class="mockup">
+            <!-- Side Navigation Bar -->
+            <nav
+              class="sidebar-nav"
+              role="navigation"
+              aria-label="Main navigation"
+            >
+              <div class="nav-logo">
+                [UNITED LOGO]<br />
+                FEEDBACK PLATFORM
+              </div>
+              <div class="nav-menu">
+                <button class="nav-tab active" role="tab" aria-selected="true">
+                  DASHBOARD
+                </button>
+                <div class="sub-menu">
+                  <button class="sub-tab">Key Metrics</button>
+                  <button class="sub-tab">Sentiment Trends</button>
+                  <button class="sub-tab">Volume Distribution</button>
+                  <button class="sub-tab">Top Issues</button>
+                </div>
+                <button class="nav-tab" role="tab" aria-selected="false">
+                  FEEDBACK
+                </button>
+                <button class="nav-tab" role="tab" aria-selected="false">
+                  ISSUES
+                </button>
+                <button class="nav-tab" role="tab" aria-selected="false">
+                  ANALYTICS
+                </button>
+                <button class="nav-tab" role="tab" aria-selected="false">
+                  REPORTS
+                </button>
+              </div>
+              <div class="user-area">
+                <div class="user-profile-box">
+                  [AVATAR]<br />
+                  <strong>JOHN DOE</strong><br />
+                  <small>EXEC - CUSTOMER EXP</small>
+                </div>
+              </div>
+            </nav>
+
+            <!-- Main Dashboard Content -->
+            <main class="main-content" role="main">
+              <header class="page-header">
+                <h2 class="page-title">Executive Dashboard</h2>
+                <p class="page-subtitle">
+                  Real-time customer feedback insights and performance
+                  indicators across all channels
+                </p>
+              </header>
+
+              <!-- Key Performance Metrics -->
+              <section
+                class="dashboard-grid"
+                aria-label="Key Performance Metrics"
+              >
+                <article class="metric-card">
+                  <div class="metric-placeholder">[FEEDBACK ICON]</div>
+                  <div class="metric-value">1,247</div>
+                  <div class="metric-label">New Feedback Today</div>
+                </article>
+                <article class="metric-card">
+                  <div class="metric-placeholder">[SENTIMENT ICON]</div>
+                  <div class="metric-value">8.8/10</div>
+                  <div class="metric-label">Avg Sentiment Score</div>
+                </article>
+                <article class="metric-card">
+                  <div class="metric-placeholder">[ALERT ICON]</div>
+                  <div class="metric-value">23</div>
+                  <div class="metric-label">Critical Issues</div>
+                </article>
+                <article class="metric-card">
+                  <div class="metric-placeholder">[RESOLUTION ICON]</div>
+                  <div class="metric-value">89%</div>
+                  <div class="metric-label">Resolution Rate</div>
+                </article>
+              </section>
+
+              <!-- Primary Trend Visualization -->
+              <section
+                class="chart-placeholder"
+                aria-label="Sentiment Trend Analysis"
+              >
+                <h3 class="chart-title">
+                  Customer Sentiment Trend Analysis (Last 30 Days)
+                </h3>
+                <div class="chart-description">
+                  [INTERACTIVE MULTI-LINE CHART]<br /><br />
+                  <strong>Data Sources:</strong> Feedback table,
+                  FeedbackAnalytics table<br />
+                  <strong>Lines Display:</strong><br />
+                  • Mobile App (Blue) - Sentiment from mobile feedback<br />
+                  • Social Media (Red) - Twitter, Facebook, Instagram
+                  sentiment<br />
+                  • Contact Center (Green) - Phone/chat interaction sentiment<br />
+                  • NPS Survey (Orange) - Net Promoter Score feedback<br /><br />
+                  <strong>Interactions:</strong> Hover for exact values, click
+                  legend to show/hide, zoom time range
+                </div>
+              </section>
+
+              <!-- Secondary Analytics -->
+              <section class="charts-grid">
+                <div class="chart-placeholder">
+                  <h3 class="chart-title">Feedback Volume Distribution</h3>
+                  <div class="chart-description">
+                    [PIE CHART WITH DRILL-DOWN]<br /><br />
+                    Mobile App: 45% (562 items)<br />
+                    Social Media: 25% (312 items)<br />
+                    Contact Center: 20% (249 items)<br />
+                    NPS Survey: 10% (124 items)<br /><br />
+                    <em>Click segments to view detailed breakdown</em>
+                  </div>
+                </div>
+                <div class="chart-placeholder">
+                  <h3 class="chart-title">Top Issue Categories</h3>
+                  <div class="chart-description">
+                    [HORIZONTAL BAR CHART]<br /><br />
+                    App Performance: 32% (142 issues)<br />
+                    Flight Delays: 28% (125 issues)<br />
+                    Baggage Issues: 25% (111 issues)<br />
+                    Check-in Problems: 15% (67 issues)<br /><br />
+                    <em>Bars show trend arrows for weekly change</em>
+                  </div>
+                </div>
+              </section>
+            </main>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Service Feedback Management -->
+      <section class="wireframe-section">
+        <header class="wireframe-header">
+          Feedback Management - Customer Service Interface (Role: Customer
+          Experience Manager)
+        </header>
+        <div class="wireframe-content">
+          <div class="annotation">
+            <div class="annotation-title">
+              User Story & Workflow Requirements
+            </div>
+            <div class="annotation-text">
+              <strong>As a Customer Experience Manager,</strong> I need to
+              efficiently process large volumes of customer feedback, prioritize
+              critical issues, escalate problems to appropriate teams, and track
+              resolution progress. The interface must support bulk operations,
+              provide customer context, and enable quick response actions.
+              <br /><br />
+              <strong>Key Features:</strong> Priority-based sorting, bulk
+              actions, customer history, response templates
+            </div>
+          </div>
+
+          <div class="mockup">
+            <!-- Side Navigation -->
+            <nav class="sidebar-nav" role="navigation">
+              <div class="nav-logo">
+                [UNITED LOGO]<br />
+                FEEDBACK PLATFORM
+              </div>
+              <div class="nav-menu">
+                <button class="nav-tab" role="tab">DASHBOARD</button>
+                <button class="nav-tab active" role="tab" aria-selected="true">
+                  FEEDBACK
+                </button>
+                <div class="sub-menu">
+                  <button class="sub-tab">Filters & Search</button>
+                  <button class="sub-tab">Feedback List</button>
+                  <button class="sub-tab">Bulk Actions</button>
+                  <button class="sub-tab">Response Tools</button>
+                </div>
+                <button class="nav-tab" role="tab">ISSUES</button>
+                <button class="nav-tab" role="tab">ANALYTICS</button>
+                <button class="nav-tab" role="tab">REPORTS</button>
+              </div>
+              <div class="user-area">
+                <div class="user-profile-box">
+                  [AVATAR]<br />
+                  <strong>SARAH MILLER</strong><br />
+                  <small>CUSTOMER SERVICE</small>
+                </div>
+              </div>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="main-content" role="main">
+              <header class="page-header">
+                <h2 class="page-title">Customer Feedback Management</h2>
+                <p class="page-subtitle">
+                  Process and respond to customer feedback across all channels
+                </p>
+              </header>
+
+              <!-- Filter and Search Controls -->
+              <section class="filter-bar" aria-label="Feedback Filters">
+                <div class="filter-item">
+                  <label class="filter-label" for="source-filter"
+                    >SOURCE:</label
+                  >
+                  <select class="filter-select" id="source-filter">
+                    <option value="">ALL SOURCES</option>
+                    <option value="mobile">MOBILE APP</option>
+                    <option value="social">SOCIAL MEDIA</option>
+                    <option value="contact">CONTACT CENTER</option>
+                    <option value="nps">NPS SURVEY</option>
+                  </select>
+                </div>
+                <div class="filter-item">
+                  <label class="filter-label" for="priority-filter"
+                    >PRIORITY:</label
+                  >
+                  <select class="filter-select" id="priority-filter">
+                    <option value="">ALL PRIORITIES</option>
+                    <option value="5">CRITICAL (5)</option>
+                    <option value="4">HIGH (4)</option>
+                    <option value="3">MEDIUM (3)</option>
+                    <option value="1-2">LOW (1-2)</option>
+                  </select>
+                </div>
+                <div class="filter-item">
+                  <label class="filter-label" for="time-filter"
+                    >TIME RANGE:</label
+                  >
+                  <select class="filter-select" id="time-filter">
+                    <option value="today">TODAY</option>
+                    <option value="7days">LAST 7 DAYS</option>
+                    <option value="30days">LAST 30 DAYS</option>
+                    <option value="custom">CUSTOM RANGE</option>
+                  </select>
+                </div>
+                <div
+                  class="quick-filters"
+                  role="group"
+                  aria-label="Quick Filters"
+                >
+                  <button class="quick-filter active">ALL</button>
+                  <button class="quick-filter">UNPROCESSED</button>
+                  <button class="quick-filter">NEGATIVE</button>
+                  <button class="quick-filter">PREMIUM</button>
+                  <button class="quick-filter">MY ASSIGNMENTS</button>
+                </div>
+              </section>
+
+              <!-- Feedback Items List -->
+              <section
+                class="feedback-list"
+                aria-label="Customer Feedback Items"
+              >
+                <!-- Critical Priority Item -->
+                <article
+                  class="feedback-item"
+                  data-priority="5"
+                  data-sentiment="negative"
+                >
+                  <div
+                    class="sentiment-box negative"
+                    aria-label="Negative sentiment"
+                    title="Negative Sentiment Score: -0.8"
+                  ></div>
+                  <div class="feedback-content">
+                    <header class="feedback-meta">
+                      <span class="priority-box">PRIORITY 5 - CRITICAL</span>
+                      <span>📱 MOBILE APP</span>
+                      <span>⏰ 2 HRS AGO</span>
+                      <span>👑 PREMIUM CUSTOMER</span>
+                      <span>✈️ FLIGHT: ICST4R5</span>
+                      <span>📊 SENTIMENT: -0.8</span>
+                    </header>
+                    <div class="feedback-text">
+                      "App crashed during check-in process for flight ICST4R5.
+                      Lost my seat selection and had to start over. This is
+                      completely unacceptable for a premium customer. I've been
+                      loyal to United for 10+ years and expect much better
+                      service. Need immediate resolution or I'm seriously
+                      considering switching airlines. This has happened twice
+                      this month!"
+                    </div>
+                    <footer class="feedback-actions">
+                      <button class="btn btn-primary">CREATE ISSUE</button>
+                      <button class="btn">VIEW CUSTOMER</button>
+                      <button class="btn">ESCALATE</button>
+                      <button class="btn">CALL CUSTOMER</button>
+                      <button class="btn">ADD NOTE</button>
+                      <button class="btn">ASSIGN AGENT</button>
+                    </footer>
+                  </div>
+                </article>
+
+                <!-- Positive Feedback -->
+                <article
+                  class="feedback-item"
+                  data-priority="2"
+                  data-sentiment="positive"
+                >
+                  <div
+                    class="sentiment-box positive"
+                    aria-label="Positive sentiment"
+                    title="Positive Sentiment Score: +0.7"
+                  ></div>
+                  <div class="feedback-content">
+                    <header class="feedback-meta">
+                      <span class="priority-box">PRIORITY 2 - LOW</span>
+                      <span>🌐 SOCIAL MEDIA</span>
+                      <span>⏰ 4 HRS AGO</span>
+                      <span>⭐ FREQUENT FLYER</span>
+                      <span>📌ROUTE: ORD-LAX</span>
+                      <span>📊 SENTIMENT: +0.7</span>
+                    </header>
+                    <div class="feedback-text">
+                      "Incredible experience with United crew on my ORD to LAX
+                      flight yesterday! The new in-flight entertainment system
+                      is absolutely amazing, Wi-Fi was lightning fast throughout
+                      the entire flight, and the crew went above and beyond to
+                      make everyone comfortable. This is exactly why I stay
+                      loyal to @united! Keep up the fantastic work!
+                      #GreatService #UnitedAirlines #CustomerExperience"
+                    </div>
+                    <footer class="feedback-actions">
+                      <button class="btn btn-primary">THANK CUSTOMER</button>
+                      <button class="btn">SHARE POSITIVE</button>
+                      <button class="btn">ADD TO TESTIMONIALS</button>
+                      <button class="btn">NOTIFY CREW</button>
+                      <button class="btn">ARCHIVE</button>
+                    </footer>
+                  </div>
+                </article>
+
+                <!-- Neutral/Suggestion -->
+                <article
+                  class="feedback-item"
+                  data-priority="3"
+                  data-sentiment="neutral"
+                >
+                  <div
+                    class="sentiment-box neutral"
+                    aria-label="Neutral sentiment"
+                    title="Neutral Sentiment Score: +0.2"
+                  ></div>
+                  <div class="feedback-content">
+                    <header class="feedback-meta">
+                      <span class="priority-box">PRIORITY 3 - MEDIUM</span>
+                      <span>⭐ NPS SURVEY</span>
+                      <span>⏰ 6 HRS AGO</span>
+                      <span>👤 OCCASIONAL TRAVELER</span>
+                      <span>📈 NPS SCORE: 7/10</span>
+                      <span>📊 SENTIMENT: +0.2</span>
+                    </header>
+                    <div class="feedback-text">
+                      "Overall good experience with United. Flight was punctual,
+                      staff was professional and courteous, seat was comfortable
+                      enough for the 3-hour journey. One improvement suggestion:
+                      would love to see more healthy food options in economy
+                      class, especially vegetarian and gluten-free choices. This
+                      would really help differentiate United from other airlines
+                      and show commitment to passenger wellbeing."
+                    </div>
+                    <footer class="feedback-actions">
+                      <button class="btn btn-primary">CREATE SUGGESTION</button>
+                      <button class="btn">VIEW FULL JOURNEY</button>
+                      <button class="btn">FORWARD TO CATERING</button>
+                      <button class="btn">ADD TO PRODUCT BACKLOG</button>
+                      <button class="btn">ARCHIVE</button>
+                    </footer>
+                  </div>
+                </article>
+
+                <!-- High Priority Technical Issue -->
+                <article
+                  class="feedback-item"
+                  data-priority="4"
+                  data-sentiment="negative"
+                >
+                  <div
+                    class="sentiment-box negative"
+                    aria-label="Negative sentiment"
+                    title="Negative Sentiment Score: -0.6"
+                  ></div>
+                  <div class="feedback-content">
+                    <header class="feedback-meta">
+                      <span class="priority-box">PRIORITY 4 - HIGH</span>
+                      <span>📞 CONTACT CENTER</span>
+                      <span>⏰ 8 HRS AGO</span>
+                      <span>🎓 IC STARS ALUMNI</span>
+                      <span>🖥️ KIOSK ISSUE - ORD</span>
+                      <span>📊 SENTIMENT: -0.6</span>
+                    </header>
+                    <div class="feedback-text">
+                      "Airport kiosk at ORD Terminal C wouldn't recognize my
+                      confirmation code this morning. Tried multiple times,
+                      screen kept freezing and eventually went completely black.
+                      Had to wait in the customer service line for 45 minutes
+                      which made me almost miss my connection to Denver. This
+                      technical issue needs to be addressed immediately as it's
+                      affecting many passengers."
+                    </div>
+                    <footer class="feedback-actions">
+                      <button class="btn btn-primary">CREATE ISSUE</button>
+                      <button class="btn">NOTIFY OPERATIONS</button>
+                      <button class="btn">CHECK KIOSK STATUS</button>
+                      <button class="btn">ESCALATE TO IT</button>
+                    </footer>
+                  </div>
+                </article>
+              </section>
+            </main>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Issue Management -->
+      <section class="wireframe-section">
+        <header class="wireframe-header">
+          Issue Management - Technical Resolution Interface (Role: Technical
+          Team/Product Manager)
+        </header>
+        <div class="wireframe-content">
+          <div class="annotation">
+            <div class="annotation-title">User Story & Technical Workflow</div>
+            <div class="annotation-text">
+              <strong>As a technical team member,</strong> I need comprehensive
+              issue tracking from creation through resolution, with detailed
+              root cause analysis, team collaboration features, and customer
+              impact assessment. The system must support automated escalations,
+              and post-resolution effectiveness measurement. <br /><br />
+              <strong>Key Features:</strong> Issue lifecycle management, root
+              cause analysis, team collaboration, customer impact assessment
+            </div>
+          </div>
+
+          <div class="mockup">
+            <!-- Side Navigation -->
+            <nav class="sidebar-nav" role="navigation">
+              <div class="nav-logo">
+                [UNITED LOGO]<br />
+                FEEDBACK PLATFORM
+              </div>
+              <div class="nav-menu">
+                <button class="nav-tab" role="tab">DASHBOARD</button>
+                <button class="nav-tab" role="tab">FEEDBACK</button>
+                <button class="nav-tab active" role="tab" aria-selected="true">
+                  ISSUES
+                </button>
+                <div class="sub-menu">
+                  <button class="sub-tab">Issue List</button>
+                  <button class="sub-tab">Issue Detail</button>
+                  <button class="sub-tab">Resolution Form</button>
+                  <button class="sub-tab">Timeline Log</button>
+                </div>
+                <button class="nav-tab" role="tab">ANALYTICS</button>
+                <button class="nav-tab" role="tab">REPORTS</button>
+              </div>
+              <div class="user-area">
+                <div class="user-profile-box">
+                  [AVATAR]<br />
+                  <strong>MIKE JOHNSON</strong><br />
+                  <small>MOBILE APP TEAM</small>
+                </div>
+              </div>
+            </nav>
+
+            <!-- Issue Detail Content -->
+            <main class="main-content" role="main">
+              <header class="page-header">
+                <h2 class="page-title">
+                  Issue Detail - Mobile App Critical Failure
+                </h2>
+                <p class="page-subtitle">
+                  Check-in process crash affecting premium customers across iOS
+                  devices
+                </p>
+              </header>
+
+              <!-- Issue Summary -->
+              <section class="issue-detail-box">
+                <header class="issue-header">
+                  <div>
+                    <h3 class="issue-title">
+                      ISSUE #BMK-ICSTARS-C58: CHECK-IN APP CRASH
+                    </h3>
+                    <div class="issue-meta">
+                      <span>📅 CREATED: 2 HOURS AGO</span>
+                      <span>📱 CATEGORY: MOBILE APP PERFORMANCE</span>
+                      <span>🚨 SEVERITY: CRITICAL</span>
+                      <span>👥 IMPACT: 150+ CUSTOMERS</span>
+                    </div>
+                  </div>
+                  <div class="status-box" aria-label="Issue Status">
+                    IN PROGRESS
+                  </div>
+                </header>
+
+                <!-- Technical Description -->
+                <section class="mb-15">
+                  <h4><strong>TECHNICAL DESCRIPTION:</strong></h4>
+                  <div class="feedback-text">
+                    Multiple customers reporting app crashes during check-in
+                    process on iOS devices. Crash occurs consistently on iOS 11
+                    devices during seat map rendering phase. Error logs show we
+                    didn't make patches for older phones
+                  </div>
+                </section>
+
+                <!-- Customer Impact Analysis -->
+                <section class="mb-15">
+                  <h4><strong>CUSTOMER IMPACT ANALYSIS:</strong></h4>
+                  <div class="feedback-text">
+                    <strong>AFFECTED CUSTOMERS:</strong> 4 customers in last 4
+                    hours<br />
+                    <strong>PREMIUM/FREQUENT FLYERS:</strong> 8 customers (high
+                    revenue impact)<br />
+                    <strong>AFFECTED FLIGHTS:</strong> BMK1187, KHY2004,
+                    MAY1111, CHM1456<br />
+                    <strong>PEAK IMPACT WINDOW:</strong> 2-4 PM EST (check-in
+                    window opens 24h before flight)<br />
+                    <strong>AVERAGE SENTIMENT:</strong> -0.85 (highly
+                    negative)<br />
+                    <strong>ESCALATIONS TO MANAGEMENT:</strong> 5 cases
+                  </div>
+                </section>
+
+                <!-- Related Feedback Samples -->
+                <section class="mb-15">
+                  <h4>
+                    <strong>RELATED CUSTOMER FEEDBACK (23 TOTAL):</strong>
+                  </h4>
+                  <div
+                    class="feedback-list"
+                    style="max-height: 200px; overflow-y: auto"
+                  >
+                    <div class="feedback-item">
+                      <div class="sentiment-box negative"></div>
+                      <div class="feedback-content">
+                        <div class="feedback-meta">
+                          <span
+                            >PREMIUM - 2 HRS AGO - PRIORITY 5 - SENTIMENT:
+                            -0.9</span
+                          >
+                        </div>
+                        <div class="feedback-text">
+                          "App crashed during UA1234 check-in. Lost seat
+                          selection. Unacceptable for premium customer."
+                        </div>
+                      </div>
+                    </div>
+                    <div class="feedback-item">
+                      <div class="sentiment-box negative"></div>
+                      <div class="feedback-content">
+                        <div class="feedback-meta">
+                          <span
+                            >FREQUENT FLYER - 3 HRS AGO - PRIORITY 4 -
+                            SENTIMENT: -0.7</span
+                          >
+                        </div>
+                        <div class="feedback-text">
+                          "App keeps crashing when I try to check in. Had to use
+                          website instead. Very frustrating."
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="p-10 text-center bg-light">
+                    <button class="btn">VIEW ALL 23 FEEDBACK ITEMS</button>
+                    <button class="btn">EXPORT FEEDBACK DATA</button>
+                    <button class="btn">ANALYZE SENTIMENT TRENDS</button>
+                  </div>
+                </section>
+              </section>
+
+              <!-- Resolution Management Form -->
+              <section class="form-section">
+                <h3 class="mb-15">
+                  <strong>RESOLUTION MANAGEMENT & TRACKING</strong>
+                </h3>
+                <div
+                  style="
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 15px;
+                    margin-bottom: 15px;
+                  "
+                >
+                  <div class="form-group">
+                    <label class="form-label" for="resolution-type"
+                      >RESOLUTION TYPE</label
+                    >
+                    <select class="form-select" id="resolution-type" required>
+                      <option value="">SELECT RESOLUTION TYPE...</option>
+                      <option value="hotfix">IMMEDIATE HOTFIX</option>
+                      <option value="workaround">TEMPORARY WORKAROUND</option>
+                      <option value="full-fix">FULL FIX IN NEXT RELEASE</option>
+                      <option value="policy">POLICY/PROCESS CHANGE</option>
+                      <option value="vendor">THIRD-PARTY VENDOR ISSUE</option>
+                      <option value="no-action">NO ACTION REQUIRED</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="assigned-member"
+                      >ASSIGNED TEAM MEMBER</label
+                    >
+                    <select class="form-select" id="assigned-member" required>
+                      <option value="mike-johnson">
+                        MIKE JOHNSON - MOBILE APP LEAD
+                      </option>
+                      <option value="sarah-chen">
+                        SARAH CHEN - iOS DEVELOPER
+                      </option>
+                      <option value="tom-wilson">
+                        TOM WILSON - QA ENGINEER
+                      </option>
+                      <option value="anna-rodriguez">
+                        ANNA RODRIGUEZ - UX DESIGNER
+                      </option>
+                      <option value="david-kim">
+                        DAVID KIM - BACKEND ENGINEER
+                      </option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="root-cause"
+                    >ROOT CAUSE ANALYSIS (REQUIRED)</label
+                  >
+                  <textarea
+                    class="form-textarea"
+                    id="root-cause"
+                    style="height: 100px"
+                    placeholder="PROVIDE DETAILED TECHNICAL ROOT CAUSE ANALYSIS..."
+                    required
+                  ></textarea>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="resolution-steps"
+                    >RESOLUTION STEPS & IMPLEMENTATION PLAN</label
+                  >
+                  <textarea
+                    class="form-textarea"
+                    id="resolution-steps"
+                    style="height: 100px"
+                    placeholder="DOCUMENT SPECIFIC RESOLUTION ACTIONS TAKEN..."
+                    required
+                  ></textarea>
+                </div>
+                <div
+                  style="
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 15px;
+                  "
+                >
+                  <div class="form-group">
+                    <label class="form-label" for="completion-time"
+                      >ESTIMATED COMPLETION</label
+                    >
+                    <input
+                      type="datetime-local"
+                      class="form-input"
+                      id="completion-time"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="notification"
+                      >CUSTOMER NOTIFICATION REQUIRED</label
+                    >
+                    <select class="form-select" id="notification">
+                      <option value="none">NO NOTIFICATION</option>
+                      <option value="email">EMAIL TO AFFECTED CUSTOMERS</option>
+                      <option value="push">PUSH NOTIFICATION</option>
+                      <option value="social">SOCIAL MEDIA UPDATE</option>
+                      <option value="all">ALL COMMUNICATION CHANNELS</option>
+                    </select>
+                  </div>
+                </div>
+                <footer class="p-20 text-center">
+                  <button class="btn btn-primary">SAVE PROGRESS</button>
+                  <button class="btn btn-primary">MARK AS RESOLVED</button>
+                  <button class="btn">ESCALATE TO MANAGER</button>
+                  <button class="btn">REQUEST CODE REVIEW</button>
+                  <button class="btn">SCHEDULE DEPLOYMENT</button>
+                  <button class="btn">NOTIFY CUSTOMERS</button>
+                </footer>
+              </section>
+
+              <!-- Issue Timeline -->
+              <section class="form-section">
+                <h3 class="mb-15">
+                  <strong>ISSUE TIMELINE & COLLABORATION LOG</strong>
+                </h3>
+                <div class="issue-detail-box" style="margin-bottom: 0">
+                  <div class="p-10 border-bottom" style="background: #f0f0f0">
+                    <strong>2:30 PM - ISSUE CREATED</strong> by Sarah Miller
+                    (Customer Service)<br />
+                    <small
+                      >Initial escalation from customer feedback aggregation
+                      system</small
+                    >
+                  </div>
+                  <div class="p-10 border-bottom">
+                    <strong>2:45 PM - ASSIGNED TO MOBILE TEAM</strong> by System
+                    (Auto-routing)<br />
+                    <small
+                      >Priority 5 issue auto-assigned to Mike Johnson based on
+                      category routing rules</small
+                    >
+                  </div>
+                  <div class="p-10 border-bottom">
+                    <strong>3:00 PM - INVESTIGATION STARTED</strong> by Mike
+                    Johnson<br />
+                    <small
+                      >Began crash log analysis, contacted affected customers
+                      for device details</small
+                    >
+                  </div>
+                  <div class="p-10 border-bottom">
+                    <strong>3:15 PM - ROOT CAUSE IDENTIFIED</strong> by Sarah
+                    Chen<br />
+                    <small
+                      >Memory leak in SeatMapRenderer.swift confirmed through
+                      crash log analysis</small
+                    >
+                  </div>
+                  <div class="p-10" style="background: #fff8dc">
+                    <strong>4:00 PM - FIX IN DEVELOPMENT</strong> by Sarah Chen
+                    (CURRENT)<br />
+                    <small
+                      >Hotfix v2.1.3 in progress, ETA 6:00 PM, App Store
+                      expedited review requested</small
+                    >
+                  </div>
+                </div>
+              </section>
+            </main>
+          </div>
+        </div>
+      </section>
+
+      <!-- Analytics Dashboard -->
+      <section class="wireframe-section">
+        <header class="wireframe-header">
+          Analytics Dashboard - Advanced Data Analysis (Role: Data
+          Analyst/Product Manager)
+        </header>
+        <div class="wireframe-content">
+          <div class="annotation">
+            <div class="annotation-title">
+              User Story & Analytics Requirements
+            </div>
+            <div class="annotation-text">
+              <strong>As a data analyst,</strong> I need comprehensive analytics
+              to identify trends, measure customer satisfaction improvements,
+              track resolution performance across teams, and generate actionable
+              insights for strategic decision-making. The system must provide
+              predictive analytics, statistical analysis, and executive
+              reporting capabilities. <br /><br />
+              <strong>Key Features:</strong> Trend analysis, predictive
+              modeling, statistical insights, executive reporting, data export
+            </div>
+          </div>
+
+          <div class="mockup">
+            <!-- Side Navigation -->
+            <nav class="sidebar-nav" role="navigation">
+              <div class="nav-logo">
+                [UNITED LOGO]<br />
+                FEEDBACK PLATFORM
+              </div>
+              <div class="nav-menu">
+                <button class="nav-tab" role="tab">DASHBOARD</button>
+                <button class="nav-tab" role="tab">FEEDBACK</button>
+                <button class="nav-tab" role="tab">ISSUES</button>
+                <button class="nav-tab active" role="tab" aria-selected="true">
+                  ANALYTICS
+                </button>
+                <div class="sub-menu">
+                  <button class="sub-tab">Control Panel</button>
+                  <button class="sub-tab">KPIs</button>
+                  <button class="sub-tab">Journey Heat Map</button>
+                  <button class="sub-tab">Performance Charts</button>
+                  <button class="sub-tab">Trend Analysis</button>
+                  <button class="sub-tab">Statistical Tools</button>
+                </div>
+              </div>
+              <div class="user-area">
+                <div class="user-profile-box">
+                  [AVATAR]<br />
+                  <strong>ANNA LEE</strong><br />
+                  <small>DATA ANALYTICS TEAM</small>
+                </div>
+              </div>
+            </nav>
+
+            <!-- Analytics Content -->
+            <main class="main-content" role="main">
+              <header class="page-header">
+                <h2 class="page-title">Customer Experience Analytics</h2>
+                <p class="page-subtitle">
+                  Advanced analytics, trend analysis, and strategic insights
+                  across all feedback channels
+                </p>
+              </header>
+
+              <!-- Analytics Control Panel -->
+              <section class="filter-bar" aria-label="Analytics Filters">
+                <div class="filter-item">
+                  <label class="filter-label" for="time-period"
+                    >TIME PERIOD:</label
+                  >
+                  <select class="filter-select" id="time-period">
+                    <option value="30days" selected>LAST 30 DAYS</option>
+                    <option value="90days">LAST 90 DAYS</option>
+                    <option value="6months">LAST 6 MONTHS</option>
+                    <option value="1year">LAST YEAR</option>
+                    <option value="custom">CUSTOM RANGE</option>
+                  </select>
+                </div>
+                <div class="filter-item">
+                  <label class="filter-label" for="segment"
+                    >CUSTOMER SEGMENT:</label
+                  >
+                  <select class="filter-select" id="segment">
+                    <option value="all" selected>ALL CUSTOMERS</option>
+                    <option value="premium">PREMIUM MEMBERS</option>
+                    <option value="frequent">FREQUENT FLYERS</option>
+                    <option value="occasional">OCCASIONAL TRAVELERS</option>
+                    <option value="new">NEW CUSTOMERS</option>
+                  </select>
+                </div>
+                <div class="filter-item">
+                  <label class="filter-label" for="location">HUB/ROUTE:</label>
+                  <select class="filter-select" id="location">
+                    <option value="all" selected>ALL LOCATIONS</option>
+                    <option value="ord">ORD - CHICAGO</option>
+                    <option value="ewr">EWR - NEWARK</option>
+                    <option value="sfo">SFO - SAN FRANCISCO</option>
+                    <option value="iah">IAH - HOUSTON</option>
+                  </select>
+                </div>
+                <div class="quick-filters" role="group">
+                  <button class="quick-filter active">ALL DATA</button>
+                  <button class="quick-filter">TRENDS</button>
+                  <button class="quick-filter">OUTLIERS</button>
+                  <button class="quick-filter">PREDICTIONS</button>
+                </div>
+              </section>
+
+              <!-- Key Performance Indicators -->
+              <section
+                class="dashboard-grid"
+                aria-label="Key Performance Indicators"
+              >
+                <article class="metric-card">
+                  <div class="metric-placeholder">[SATISFACTION GAUGE]</div>
+                  <div class="metric-value">4.2/5.0</div>
+                  <div class="metric-label">Customer Satisfaction Index</div>
+                </article>
+                <article class="metric-card">
+                  <div class="metric-placeholder">[RESOLUTION CHART]</div>
+                  <div class="metric-value">78%</div>
+                  <div class="metric-label">Issue Resolution Rate</div>
+                </article>
+                <article class="metric-card">
+                  <div class="metric-placeholder">[TIMER ICON]</div>
+                  <div class="metric-value">2.3h</div>
+                  <div class="metric-label">Avg Resolution Time</div>
+                </article>
+                <article class="metric-card">
+                  <div class="metric-placeholder">[TREND ARROW]</div>
+                  <div class="metric-value">+12%</div>
+                  <div class="metric-label">Sentiment Improvement</div>
+                </article>
+              </section>
+
+              <!-- Customer Journey Heat Map -->
+              <section class="chart-placeholder">
+                <h3 class="chart-title">
+                  Customer Journey Sentiment Heat Map Analysis
+                </h3>
+                <div class="chart-description">
+                  [INTERACTIVE HEAT MAP VISUALIZATION]<br /><br />
+                  <strong>Journey Stages:</strong><br />
+                  BOOKING → CHECK-IN → SECURITY → LOUNGE → GATE → BOARDING →
+                  IN-FLIGHT → ARRIVAL → BAGGAGE → POST-FLIGHT<br /><br />
+                  <strong>Heat Map Legend:</strong><br />
+                  🟢 Green = Positive Sentiment (>0.3) | 🟡 Yellow = Neutral
+                  (-0.3 to 0.3) | 🔴 Red = Negative (<-0.3)<br /><br />
+                  <strong>Data Sources:</strong> CustomerJourney,
+                  FeedbackAnalytics, Feedback tables<br />
+                  <strong>Interactions:</strong> Click any stage for detailed
+                  drill-down, hover for exact metrics, filter by customer
+                  segment
+                </div>
+              </section>
+
+              <!-- Advanced Analytics Charts -->
+              <section class="charts-grid">
+                <div class="chart-placeholder">
+                  <h3 class="chart-title">
+                    Team Performance & Resolution Metrics
+                  </h3>
+                  <div class="chart-description">
+                    [MULTI-AXIS BAR & LINE CHART]<br /><br />
+                    <strong>Teams & Performance:</strong><br />
+                    CUSTOMER SERVICE: 4.2h avg, 156 issues<br />
+                    IT SUPPORT: 6.1h avg, 89 issues<br />
+                    MOBILE TEAM: 3.8h avg, 67 issues<br />
+                    OPERATIONS: 5.4h avg, 123 issues<br /><br />
+                    <strong>Secondary Metrics:</strong> Volume trends,
+                    effectiveness ratings
+                  </div>
+                </div>
+                <div class="chart-placeholder">
+                  <h3 class="chart-title">Issue Distribution by Application</h3>
+                  <div class="chart-description">
+                    [ENHANCED DONUT CHART WITH TRENDS]<br /><br />
+                    <strong>Application Breakdown:</strong><br />
+                    MOBILE APP: 35% (156 issues, avg severity 3.2)<br />
+                    WEBSITE: 28% (124 issues, avg severity 2.8)<br />
+                    IN-FLIGHT SYSTEMS: 22% (98 issues, avg severity 2.1)<br />
+                    KIOSKS: 15% (67 issues, avg severity 3.6)<br /><br />
+                    <strong>Center Display:</strong> Total volume trends over
+                    time
+                  </div>
+                </div>
+              </section>
+
+              <!-- AI-Powered Trend Analysis -->
+              <section class="chart-placeholder">
+                <h3 class="chart-title">
+                  AI-Powered Keyword Trend Analysis & Topic Modeling
+                </h3>
+                <div class="chart-description">
+                  [COMBINED WORD CLOUD + TREND LINE VISUALIZATION]<br /><br />
+                  <strong>Emerging Issues (Rising Trends):</strong><br />
+                  • "app crash" (↑15% trend, 89 mentions)<br />
+                  • "seat selection" (↑8% trend, 67 mentions)<br />
+                  • "wifi problems" (↑12% trend, 45 mentions)<br /><br />
+                  <strong>Improving Areas (Positive Trends):</strong><br />
+                  • "excellent service" (↑22% positive mentions)<br />
+                  • "on time performance" (↑18% positive sentiment)<br />
+                  • "friendly crew" (↑9% satisfaction increase)<br /><br />
+                  <strong>AI Insights:</strong> Seasonal patterns,
+                  route-specific trends, predictive recommendations<br />
+                  <strong>Interactions:</strong> Click keywords for related
+                  feedback, export trend data, set alerts
+                </div>
+              </section>
+
+              <!-- Statistical Analysis & Predictive Modeling -->
+              <section class="form-section">
+                <h3 class="mb-15">
+                  <strong>STATISTICAL ANALYSIS & PREDICTIVE INSIGHTS</strong>
+                </h3>
+                <div
+                  style="
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                    gap: 15px;
+                    margin-bottom: 20px;
+                  "
+                >
+                  <article class="metric-card" style="height: auto">
+                    <div class="metric-placeholder">[CORRELATION ICON]</div>
+                    <div class="metric-value">0.73</div>
+                    <div class="metric-label">
+                      Sentiment-Resolution Correlation
+                    </div>
+                  </article>
+                  <article class="metric-card" style="height: auto">
+                    <div class="metric-placeholder">[PREDICTION ICON]</div>
+                    <div class="metric-value">+8%</div>
+                    <div class="metric-label">
+                      Predicted Sentiment Improvement
+                    </div>
+                  </article>
+                  <article class="metric-card" style="height: auto">
+                    <div class="metric-placeholder">[CONFIDENCE ICON]</div>
+                    <div class="metric-value">94%</div>
+                    <div class="metric-label">Model Confidence Level</div>
+                  </article>
+                  <article class="metric-card" style="height: auto">
+                    <div class="metric-placeholder">[SEASONAL ICON]</div>
+                    <div class="metric-value">Q4</div>
+                    <div class="metric-label">Peak Issue Season</div>
+                  </article>
+                </div>
+                <div class="p-15 border-solid">
+                  <h4 class="mb-10">
+                    <strong>ADVANCED ANALYTICS TOOLS:</strong>
+                  </h4>
+                  <div class="analytics-tools-grid">
+                    <button class="btn">CORRELATION ANALYSIS</button>
+                    <button class="btn">REGRESSION MODELING</button>
+                    <button class="btn">PREDICTIVE FORECASTING</button>
+                    <button class="btn">STATISTICAL REPORT</button>
+                    <button class="btn">AI INSIGHTS</button>
+                    <button class="btn">SCHEDULE REPORT</button>
+                  </div>
+                </div>
+              </section>
+            </main>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
